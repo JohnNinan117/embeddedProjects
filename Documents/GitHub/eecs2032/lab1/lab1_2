@@ -1,0 +1,6 @@
+a) ls -d .[^.]*
+b) cat '*notes?.txt'
+c) mv 'hello$world.txt' greetings.txt
+d) ls -d /data/project*
+e) ls '~/*.sh' > 'scripts_list.txt'
+
